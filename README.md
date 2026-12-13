@@ -1,4 +1,4 @@
-# MyProject001 – Selenium Automation Testing
+# Selenium-WebDriver-Basics-with-Java
 
 ## 📌 Project Overview
 This project contains my basic Selenium WebDriver automation practices using Java. The main purpose of this project is to learn and practice web application automation, understand Selenium WebDriver methods, and improve my automation testing skills.
@@ -31,6 +31,11 @@ This project includes basic Selenium WebDriver actions, such as:
 - JavaScript Executor
 - Scroll Web Pages
 - WebElement Locators
+- SelectByVisibleTextTest
+- SelectByValueTest
+-SelectByIndexTest
+- DragAndDropTest
+- ScrollToElementTest
 - Basic TestNG Annotations
 
 ## 📂 Project Structure
